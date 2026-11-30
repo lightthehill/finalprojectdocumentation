@@ -21,7 +21,7 @@
      이름을 맞춰주세요. 파일이 없으면 "이미지 자리" 박스가 보입니다.
   4. 캐릭터    : 표지 그림은 images/characters.jpg 파일이에요. 바꾸려면 같은 이름으로 덮어쓰기.
   5. 말풍선    : <div class="bubble">문구<span class="time">시간</span></div>
-  6. 영상      : #video 섹션 iframe src 를 유튜브/비메오 embed 주소로 교체.
+  6. 영상      : 같은 폴더의 video.mp4 가 재생돼요. 바꾸려면 같은 이름으로 덮어쓰기.
   7. 색 / 폰트 : style.css 맨 위 :root 변수만 바꾸면 전체가 바뀝니다.
   ================================================================
 -->
@@ -335,16 +335,13 @@
       <h2>Video</h2>
       <p class="lead">실제 사용 장면</p>
 
-      <div class="video-wrap">
-        <!--
-          유튜브: https://www.youtube.com/embed/영상ID
-          비메오: https://player.vimeo.com/video/영상ID
-          직접 파일: iframe 대신 <video src="videos/demo.mp4" controls playsinline></video>
-        -->
-        <iframe src="" title="실사용 영상"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen></iframe>
-        <div class="video-ph">영상 자리<br /><span class="small">iframe src에 embed 주소를 넣으면 사라져요</span></div>
+      <!--
+        영상 파일은 index.html 과 같은 폴더의 video.mp4 를 재생합니다.
+        다른 파일로 바꾸려면 src="video.mp4" 의 이름만 바꿔주세요.
+        poster="images/파일.jpg" 를 넣으면 재생 전 대표 이미지를 정할 수 있어요.
+      -->
+      <div class="video-file">
+        <video src="video.mp4" controls playsinline preload="metadata"></video>
       </div>
     </section>
 
@@ -383,15 +380,6 @@
       }
       if (img.complete && img.naturalWidth === 0) markEmpty();
       img.addEventListener('error', markEmpty);
-    });
-
-    // 영상 주소가 비어 있으면 안내 문구를 보여줍니다.
-    var frame = document.querySelector('.video-wrap iframe');
-    if (frame && frame.getAttribute('src')) {
-      document.querySelector('.video-ph').style.display = 'none';
-    } else if (frame) {
-      frame.style.display = 'none';
-    }
-  </script>
+    });  </script>
 </body>
 </html>

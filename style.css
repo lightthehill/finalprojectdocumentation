@@ -268,3 +268,10 @@ strong { font-weight: 600; color: var(--ink); }
   .transform-row .arrow { transform: rotate(90deg); }
   .phones { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ---------- 영상 파일 (세로 영상) ---------- */
+.video-file { width: min(380px, 100%); margin: 0 auto; }
+.video-file video {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--line); background: var(--bg);
+}
