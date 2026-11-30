@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[앱 이름] — Documentation</title>
+
+  <!-- 폰트: Pretendard (깔끔한 한글 고딕) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<!--
+  ================================================================
+  ✏️ 수정 가이드
+  ----------------------------------------------------------------
+  1. 글 내용  : 이 파일(index.html)에서 바로 고치면 됩니다.
+  2. 회색 점선 밑줄 글(class="todo")은 아직 채워야 할 자리예요.
+     다 채우면 class="todo" 를 지워주세요.
+  3. 이미지    : images 폴더에 파일을 넣고 <img src="images/파일이름"> 과
+     이름을 맞춰주세요. 파일이 없으면 "이미지 자리" 박스가 보입니다.
+  4. 캐릭터    : 표지 그림은 images/characters.jpg 파일이에요. 바꾸려면 같은 이름으로 덮어쓰기.
+  5. 말풍선    : <div class="bubble">문구<span class="time">시간</span></div>
+  6. 영상      : #video 섹션 iframe src 를 유튜브/비메오 embed 주소로 교체.
+  7. 색 / 폰트 : style.css 맨 위 :root 변수만 바꾸면 전체가 바뀝니다.
+  ================================================================
+-->
+
+<body>
+
+  <!-- ───────── 상단 내비게이션 ───────── -->
+  <nav class="nav">
+    <a href="#top" class="nav-logo"><span class="todo">앱 이름</span></a>
+    <ul>
+      <li><a href="#concept">컨셉</a></li>
+      <li><a href="#who">대상</a></li>
+      <li><a href="#context">맥락</a></li>
+      <li><a href="#how">작동 방식</a></li>
+      <li><a href="#screens">화면</a></li>
+      <li><a href="#feedback">피드백</a></li>
+      <li><a href="#video">영상</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ───────── 표지 ───────── -->
+  <header class="hero" id="top">
+    <p class="label">인터렉티브 디자인 (2) · 기말 과제</p>
+
+    <div class="bubble hero-bubble">
+      할머니 댁에 도착했어요 !
+      <span class="time">2026/12/00 18:00</span>
+    </div>
+
+    <!-- 두 캐릭터 그림 (images/characters.jpg) -->
+    <img class="pair-img" src="images/characters.jpg" alt="이모와 할머니가 나란히 서 있는 손그림" />
+
+    <h1 class="hero-title"><span class="todo">앱 이름</span></h1>
+    <p class="hero-lead">
+      할머니가 집에 도착해 <span class="red">콕 찌르기</span> 또는 <span class="red">목소리</span>로 알리면,<br />
+      이모에게 “도착했어요 !” 말풍선이 전해지는 웹앱
+    </p>
+
+    <p class="hero-meta">
+      C240007 박경은 · 2026. 12
+      <!-- 웹앱 주소를 넣어주세요 -->
+      <a class="btn" href="#" target="_blank">웹앱 열어보기 →</a>
+    </p>
+  </header>
+
+
+  <main>
+
+    <!-- ───────── 01 컨셉 ───────── -->
+    <section id="concept" class="section">
+      <p class="label">01</p>
+      <h2>Concept</h2>
+
+      <p class="lead">
+        할머니가 외출 후 집에 잘 들어가셨는지 확인하려면, 지금은 이모가 전화를 걸거나
+        할머니가 직접 문자를 보내셔야 합니다.<br />
+        이 웹앱은 그 확인을 <span class="red">손짓 하나, 말 한마디</span>로 바꿉니다.
+      </p>
+
+      <div class="compare">
+        <div class="box dashed">
+          <p class="label">기존</p>
+          <p>문자 메시지 / 전화</p>
+          <p class="small">작은 글씨와 버튼은 번거롭고, 이모는 연락이 올 때까지 기다려야 해요.</p>
+        </div>
+        <p class="arrow">→</p>
+        <div class="box">
+          <p class="label red">웹앱</p>
+          <p>접속 → 동작 / 소리</p>
+          <p class="small">집에 들어와 콕 찌르거나 말하면, 이모에게 바로 도착 알림이 가요.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ───────── 02 대상 ───────── -->
+    <section id="who" class="section">
+      <p class="label">02</p>
+      <h2>Who</h2>
+      <p class="lead">이모와 할머니, 두 사람만을 위한 앱</p>
+
+      <div class="grid two">
+        <div class="box">
+          <p class="label red">보내는 사람</p>
+          <h3>할머니 <span class="small">(엄마)</span></h3>
+          <ul>
+            <li class="todo">연세, 사는 곳 (예: 70대, 혼자 지내심)</li>
+            <li class="todo">스마트폰 습관 (예: 전화는 하시지만 문자 입력은 어려워하심)</li>
+            <li class="todo">외출 패턴 (예: 복지관, 시장)</li>
+          </ul>
+        </div>
+        <div class="box">
+          <p class="label red">받는 사람</p>
+          <h3>이모 <span class="small">(성은)</span></h3>
+          <ul>
+            <li class="todo">할머니와의 거리 (예: 다른 동네에 삶)</li>
+            <li class="todo">지금의 확인 방법 (예: 저녁마다 전화)</li>
+            <li class="todo">걱정되는 순간 (예: 전화를 안 받으실 때)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ───────── 03 맥락 ───────── -->
+    <section id="context" class="section">
+      <p class="label">03</p>
+      <h2>Context</h2>
+
+      <dl class="context">
+        <div>
+          <dt>언제</dt>
+          <dd>이모가 할머니의 귀가나 상태를 확인하고 싶을 때<br /><span class="todo">예: 외출 후 돌아오시는 오후 4~6시</span></dd>
+        </div>
+        <div>
+          <dt>어디서</dt>
+          <dd>할머니 댁<br /><span class="todo">예: 현관 신발장 위에 세워 둔 휴대폰</span></dd>
+        </div>
+        <div>
+          <dt>어떤 상태</dt>
+          <dd>막 집에 들어와 손에 짐이 있고, 글자를 입력하기 번거로운 상태<br /><span class="todo">예: 장바구니를 든 채, 돋보기안경 없이</span></dd>
+        </div>
+      </dl>
+    </section>
+
+
+    <!-- ───────── 04 작동 방식 ───────── -->
+    <section id="how" class="section">
+      <p class="label">04</p>
+      <h2>How it works</h2>
+      <p class="lead">마우스와 키보드 대신, 몸으로</p>
+
+      <!-- 두 가지 인풋 -->
+      <div class="inputs">
+        <div class="input">
+          <!-- 콕 찌르기 아이콘 -->
+          <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
+            <circle cx="30" cy="30" r="24" />
+            <path d="M27 16v18M27 16c0-3 5-3 5 0v12M32 26c0-2 5-2 5 0v4M37 29c0-2 4-2 4 0v6c0 7-5 11-11 11s-9-4-11-8l-3-7c-1-2 2-4 4-2l3 4" />
+          </svg>
+          <h3>콕 찌르기</h3>
+          <p class="todo">카메라 앞에서 손가락으로 콕 찌르는 동작. 왜 이 동작을 골랐는지 적어주세요.</p>
+        </div>
+        <div class="input">
+          <!-- 마이크 아이콘 -->
+          <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
+            <circle cx="30" cy="30" r="24" />
+            <rect x="25" y="14" width="10" height="19" rx="5" />
+            <path d="M20 28c0 7 4 11 10 11s10-4 10-11M30 39v7M25 46h10" />
+          </svg>
+          <h3>목소리</h3>
+          <p class="todo">어떤 말을 인식하는지 (예: “나 왔다”, “도착”)</p>
+        </div>
+      </div>
+
+      <!-- 흐름: 앱 화면 순서대로 -->
+      <ol class="steps">
+        <li>
+          <p class="step-num">1</p>
+          <p class="red small">할머니가 집에 도착</p>
+          <p>웹앱을 켜면 콕 찌르기 · 마이크 버튼이 보여요.</p>
+        </li>
+        <li>
+          <p class="step-num">2</p>
+          <p class="red small">엄마가 콕 찌르기 했어요</p>
+          <p>카메라를 향해 콕 찌르거나 말을 하면, 화면 속 할머니가 이모를 콕 찔러요.</p>
+        </li>
+        <li>
+          <p class="step-num">3</p>
+          <div class="bubble mini">--- 에 도착했어요 !<span class="time">18:00</span></div>
+          <p>이모 화면에 도착 말풍선과 시간이 떠요.</p>
+        </li>
+        <li>
+          <p class="step-num">4</p>
+          <p class="red small">성은이가 콕 찌르기 했어요</p>
+          <p class="todo">이모도 콕 찔러서 “확인했어요”를 돌려줘요. (실제 기능에 맞게 수정)</p>
+        </li>
+      </ol>
+
+      <!-- 도착 기록 -->
+      <div class="log-wrap">
+        <div class="log">
+          <div class="bubble mini">할머니 댁에 도착했어요 !<span class="time">2026/12/03 17:42</span></div>
+          <div class="bubble mini">할머니 댁에 도착했어요 !<span class="time">2026/12/02 18:10</span></div>
+          <div class="bubble mini">할머니 댁에 도착했어요 !<span class="time">2026/12/01 16:55</span></div>
+        </div>
+        <p class="small">도착할 때마다 말풍선이 쌓여 기록이 돼요. <span class="todo">(예시 데이터 — 실제 기록으로 교체)</span></p>
+      </div>
+
+      <details class="tech">
+        <summary>사용한 기술</summary>
+        <ul>
+          <li class="todo">동작 인식: MediaPipe / Teachable Machine / ml5.js …</li>
+          <li class="todo">음성 인식: Web Speech API …</li>
+          <li class="todo">알림 전송: Firebase / Supabase …</li>
+          <li class="todo">배포: GitHub Pages / Vercel …</li>
+        </ul>
+      </details>
+    </section>
+
+
+    <!-- ───────── 05 화면 ───────── -->
+    <section id="screens" class="section">
+      <p class="label">05</p>
+      <h2>Screens</h2>
+      <p class="lead">단순한 선 그림과 빨간 글씨만으로, 전화 한 통 같은 다정함을</p>
+
+      <!-- 휴대폰 화면 비율 프레임. 파일 이름을 맞춰 images 폴더에 넣어주세요 -->
+      <div class="phones">
+        <figure class="media phone">
+          <img src="images/screen-01.png" alt="시작 화면" />
+          <figcaption>시작 — 콕 찌르기 / 마이크</figcaption>
+        </figure>
+        <figure class="media phone">
+          <img src="images/screen-02.png" alt="두 사람" />
+          <figcaption>할머니와 이모</figcaption>
+        </figure>
+        <figure class="media phone">
+          <img src="images/screen-03.png" alt="엄마가 콕 찌르기 했어요" />
+          <figcaption>엄마가 콕 찌르기 했어요</figcaption>
+        </figure>
+        <figure class="media phone">
+          <img src="images/screen-04.png" alt="도착했어요 말풍선" />
+          <figcaption>도착했어요 !</figcaption>
+        </figure>
+        <figure class="media phone">
+          <img src="images/screen-05.png" alt="성은이가 콕 찌르기 했어요" />
+          <figcaption>성은이가 콕 찌르기 했어요</figcaption>
+        </figure>
+        <figure class="media phone">
+          <img src="images/screen-06.png" alt="도착 기록" />
+          <figcaption>도착 기록</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ───────── 06 피드백 ───────── -->
+    <section id="feedback" class="section">
+      <p class="label">06</p>
+      <h2>Feedback &amp; Iteration</h2>
+      <p class="lead">실제로 써 보시게 하고, 바꾼 것들</p>
+
+      <!-- 관찰 기록: 필요한 만큼 .obs 블록을 복사해서 추가하세요 -->
+      <div class="grid two">
+        <div class="obs">
+          <div class="bubble"><span class="todo">할머니/이모가 실제로 하신 말</span></div>
+          <p><span class="red">관찰</span> <span class="todo">무엇을 보았는지 (예: 손을 너무 빨리 움직여서 인식이 안 됨)</span></p>
+          <p><span class="red">바꾼 점</span> <span class="todo">어떻게 고쳤는지 (예: 인식 시간을 늘리고 손 모양 가이드 추가)</span></p>
+        </div>
+        <div class="obs">
+          <div class="bubble"><span class="todo">“…”</span></div>
+          <p><span class="red">관찰</span> <span class="todo">…</span></p>
+          <p><span class="red">바꾼 점</span> <span class="todo">…</span></p>
+        </div>
+      </div>
+
+      <div class="beforeafter">
+        <figure class="media phone">
+          <img src="images/before-01.png" alt="수정 전" />
+          <figcaption><span class="red">Before</span> <span class="todo">수정 전</span></figcaption>
+        </figure>
+        <p class="arrow">→</p>
+        <figure class="media phone">
+          <img src="images/after-01.png" alt="수정 후" />
+          <figcaption><span class="red">After</span> <span class="todo">수정 후</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ───────── 07 영상 ───────── -->
+    <section id="video" class="section">
+      <p class="label">07</p>
+      <h2>Video</h2>
+      <p class="lead">실제 사용 장면</p>
+
+      <div class="video-wrap">
+        <!--
+          유튜브: https://www.youtube.com/embed/영상ID
+          비메오: https://player.vimeo.com/video/영상ID
+          직접 파일: iframe 대신 <video src="videos/demo.mp4" controls playsinline></video>
+        -->
+        <iframe src="" title="실사용 영상"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+        <div class="video-ph">영상 자리<br /><span class="small">iframe src에 embed 주소를 넣으면 사라져요</span></div>
+      </div>
+    </section>
+
+
+    <!-- ───────── 마무리 ───────── -->
+    <section id="outcome" class="section closing">
+      <div class="bubble">
+        이모는 할머니의 안위를 빠르고 쉽게 확인할 수 있게 된다.
+      </div>
+      <p class="lead">자녀 또는 손자는 노부모의 안전을 쉽게 확인할 수 있게 된다.</p>
+      <p class="todo">회고: 만들면서 느낀 점, 앞으로 더 해보고 싶은 것</p>
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <p>인터렉티브 디자인 (2) · 기말 과제 · C240007 박경은</p>
+    <p>Inspired by Robin Sloan,
+      <a href="https://www.robinsloan.com/notes/home-cooked-app/" target="_blank">“A web app can be a home-cooked meal”</a></p>
+  </footer>
+
+
+  <script>
+    // 이미지 파일이 아직 없으면 "이미지 자리" 박스를 대신 보여줍니다.
+    document.querySelectorAll('.media img').forEach(function (img) {
+      function markEmpty() {
+        var fig = img.closest('.media');
+        fig.classList.add('empty');
+        fig.setAttribute('data-path', img.getAttribute('src'));
+      }
+      if (img.complete && img.naturalWidth === 0) markEmpty();
+      img.addEventListener('error', markEmpty);
+    });
+
+    // 영상 주소가 비어 있으면 안내 문구를 보여줍니다.
+    var frame = document.querySelector('.video-wrap iframe');
+    if (frame && frame.getAttribute('src')) {
+      document.querySelector('.video-ph').style.display = 'none';
+    } else if (frame) {
+      frame.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
