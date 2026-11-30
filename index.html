@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>[앱 이름] — Documentation</title>
+  <title>안부 콕 — Documentation</title>
 
   <!-- 폰트: Pretendard (깔끔한 한글 고딕) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
@@ -30,7 +30,7 @@
 
   <!-- ───────── 상단 내비게이션 ───────── -->
   <nav class="nav">
-    <a href="#top" class="nav-logo"><span class="todo">앱 이름</span></a>
+    <a href="#top" class="nav-logo">안부 콕</a>
     <ul>
       <li><a href="#concept">컨셉</a></li>
       <li><a href="#who">대상</a></li>
@@ -48,24 +48,24 @@
     <p class="label">인터렉티브 디자인 (2) · 기말 과제</p>
 
     <div class="bubble hero-bubble">
-      할머니 댁에 도착했어요 !
+      경로당에 도착했어요
       <span class="time">2026/12/00 18:00</span>
     </div>
 
     <!-- 두 캐릭터 그림 (images/characters.jpg) -->
     <img class="pair-img" src="images/characters.jpg" alt="이모와 할머니가 나란히 서 있는 손그림" />
 
-    <h1 class="hero-title"><span class="todo">앱 이름</span></h1>
+    <h1 class="hero-title">안부 콕</h1>
     <p class="hero-lead">
-      할머니가 집에 도착해 <span class="red">콕 찌르기</span> 또는 <span class="red">목소리</span>로 알리면,<br />
-      이모에게 “도착했어요 !” 말풍선이 전해지는 웹앱
+      할머니가 마이크를 누르고 <strong>“나 도착했어”</strong> 한마디 하면,<br />
+      이모 화면에 말풍선으로 바로 전해지는 웹앱
     </p>
 
-    <p class="hero-meta">
-      C240007 박경은 · 2026. 12
-      <!-- 웹앱 주소를 넣어주세요 -->
-      <a class="btn" href="#" target="_blank">웹앱 열어보기 →</a>
-    </p>
+    <div class="hero-links">
+      <a class="btn" href="https://lightthehill.github.io/anbbu-gran/" target="_blank">할머니 화면 열기 →</a>
+      <a class="btn" href="https://lightthehill.github.io/anbu-aunt/" target="_blank">이모 화면 열기 →</a>
+    </div>
+    <p class="hero-meta">C240007 박경은 · 2026. 12</p>
   </header>
 
 
@@ -79,20 +79,21 @@
       <p class="lead">
         할머니가 외출 후 집에 잘 들어가셨는지 확인하려면, 지금은 이모가 전화를 걸거나
         할머니가 직접 문자를 보내셔야 합니다.<br />
-        이 웹앱은 그 확인을 <span class="red">손짓 하나, 말 한마디</span>로 바꿉니다.
+        <strong>안부 콕</strong>은 그 확인을 <strong>말 한마디</strong>로 바꿉니다.
+        글자를 칠 필요 없이, 평소 전화로 하던 말을 그대로 하면 됩니다.
       </p>
 
       <div class="compare">
         <div class="box dashed">
           <p class="label">기존</p>
           <p>문자 메시지 / 전화</p>
-          <p class="small">작은 글씨와 버튼은 번거롭고, 이모는 연락이 올 때까지 기다려야 해요.</p>
+          <p class="small">작은 글씨로 문자를 치기는 번거롭고, 이모는 연락이 올 때까지 기다려야 해요.</p>
         </div>
         <p class="arrow">→</p>
         <div class="box">
-          <p class="label red">웹앱</p>
-          <p>접속 → 동작 / 소리</p>
-          <p class="small">집에 들어와 콕 찌르거나 말하면, 이모에게 바로 도착 알림이 가요.</p>
+          <p class="label">안부 콕</p>
+          <p>마이크 누르고 → 말하기</p>
+          <p class="small">“경로당에 도착했어” 한마디가 이모 화면에 말풍선과 시간으로 바로 떠요.</p>
         </div>
       </div>
     </section>
@@ -102,21 +103,21 @@
     <section id="who" class="section">
       <p class="label">02</p>
       <h2>Who</h2>
-      <p class="lead">이모와 할머니, 두 사람만을 위한 앱</p>
+      <p class="lead">이모와 할머니, 두 사람만을 위한 앱. 각자 자기 화면을 가져요.</p>
 
       <div class="grid two">
         <div class="box">
-          <p class="label red">보내는 사람</p>
+          <p class="label">할머니 화면</p>
           <h3>할머니 <span class="small">(엄마)</span></h3>
           <ul>
             <li class="todo">연세, 사는 곳 (예: 70대, 혼자 지내심)</li>
             <li class="todo">스마트폰 습관 (예: 전화는 하시지만 문자 입력은 어려워하심)</li>
-            <li class="todo">외출 패턴 (예: 복지관, 시장)</li>
+            <li class="todo">외출 패턴 (예: 경로당, 시장)</li>
           </ul>
         </div>
         <div class="box">
-          <p class="label red">받는 사람</p>
-          <h3>이모 <span class="small">(성은)</span></h3>
+          <p class="label">이모 화면</p>
+          <h3>이모 <span class="small">(성윤)</span></h3>
           <ul>
             <li class="todo">할머니와의 거리 (예: 다른 동네에 삶)</li>
             <li class="todo">지금의 확인 방법 (예: 저녁마다 전화)</li>
@@ -135,15 +136,15 @@
       <dl class="context">
         <div>
           <dt>언제</dt>
-          <dd>이모가 할머니의 귀가나 상태를 확인하고 싶을 때<br /><span class="todo">예: 외출 후 돌아오시는 오후 4~6시</span></dd>
+          <dd>할머니가 외출했다가 집이나 목적지에 도착했을 때, 이모가 할머니의 귀가나 상태를 확인하고 싶을 때<br /><span class="todo">예: 경로당에서 돌아오시는 오후 4~6시</span></dd>
         </div>
         <div>
           <dt>어디서</dt>
-          <dd>할머니 댁<br /><span class="todo">예: 현관 신발장 위에 세워 둔 휴대폰</span></dd>
+          <dd>할머니 댁, 경로당 같은 할머니가 도착하는 곳 / 이모는 직장이나 집에서<br /><span class="todo">예: 할머니 휴대폰 홈 화면에 할머니 화면을 추가해 둠</span></dd>
         </div>
         <div>
           <dt>어떤 상태</dt>
-          <dd>막 집에 들어와 손에 짐이 있고, 글자를 입력하기 번거로운 상태<br /><span class="todo">예: 장바구니를 든 채, 돋보기안경 없이</span></dd>
+          <dd>막 도착해 손에 짐이 있고, 돋보기안경 없이 글자를 입력하기 어려운 상태<br /><span class="todo">예: 장바구니를 든 채 현관에 들어선 순간</span></dd>
         </div>
       </dl>
     </section>
@@ -153,19 +154,10 @@
     <section id="how" class="section">
       <p class="label">04</p>
       <h2>How it works</h2>
-      <p class="lead">마우스와 키보드 대신, 몸으로</p>
+      <p class="lead">키보드 대신 목소리로. 화면에는 버튼 세 개뿐이에요.</p>
 
-      <!-- 두 가지 인풋 -->
+      <!-- 버튼 세 개 -->
       <div class="inputs">
-        <div class="input">
-          <!-- 콕 찌르기 아이콘 -->
-          <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
-            <circle cx="30" cy="30" r="24" />
-            <path d="M27 16v18M27 16c0-3 5-3 5 0v12M32 26c0-2 5-2 5 0v4M37 29c0-2 4-2 4 0v6c0 7-5 11-11 11s-9-4-11-8l-3-7c-1-2 2-4 4-2l3 4" />
-          </svg>
-          <h3>콕 찌르기</h3>
-          <p class="todo">카메라 앞에서 손가락으로 콕 찌르는 동작. 왜 이 동작을 골랐는지 적어주세요.</p>
-        </div>
         <div class="input">
           <!-- 마이크 아이콘 -->
           <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
@@ -173,53 +165,96 @@
             <rect x="25" y="14" width="10" height="19" rx="5" />
             <path d="M20 28c0 7 4 11 10 11s10-4 10-11M30 39v7M25 46h10" />
           </svg>
-          <h3>목소리</h3>
-          <p class="todo">어떤 말을 인식하는지 (예: “나 왔다”, “도착”)</p>
+          <h3>마이크</h3>
+          <p>한 번 누르면 듣기 시작, 다시 누르면 보내기.<br />말하는 동안 글자가 말풍선에 실시간으로 떠요.</p>
+        </div>
+        <div class="input">
+          <!-- 콕 아이콘 -->
+          <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
+            <circle cx="30" cy="30" r="24" />
+            <path d="M27 16v18M27 16c0-3 5-3 5 0v12M32 26c0-2 5-2 5 0v4M37 29c0-2 4-2 4 0v6c0 7-5 11-11 11s-9-4-11-8l-3-7c-1-2 2-4 4-2l3 4" />
+          </svg>
+          <h3>콕</h3>
+          <p>말 없이 안부만 전하고 싶을 때.<br />상대 화면에서 그림 속 내가 상대를 콕 찔러요.</p>
+        </div>
+        <div class="input">
+          <!-- 기록 아이콘 -->
+          <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
+            <circle cx="30" cy="30" r="24" />
+            <path d="M20 21h20M20 30h20M20 39h13" />
+          </svg>
+          <h3>기록</h3>
+          <p>상대가 보낸 말이 날짜·시간과 함께<br />말풍선으로 차곡차곡 쌓여요.</p>
         </div>
       </div>
 
-      <!-- 흐름: 앱 화면 순서대로 -->
+      <!-- 흐름 -->
       <ol class="steps">
         <li>
           <p class="step-num">1</p>
-          <p class="red small">할머니가 집에 도착</p>
-          <p>웹앱을 켜면 콕 찌르기 · 마이크 버튼이 보여요.</p>
+          <p class="step-title">할머니가 도착</p>
+          <p>할머니 화면을 열고 마이크를 한 번 눌러요.</p>
         </li>
         <li>
           <p class="step-num">2</p>
-          <p class="red small">엄마가 콕 찌르기 했어요</p>
-          <p>카메라를 향해 콕 찌르거나 말을 하면, 화면 속 할머니가 이모를 콕 찔러요.</p>
+          <div class="bubble mini">듣는 중…</div>
+          <p>“경로당에 도착했어” 하고 말하면, 글자가 할머니와 이모 화면에 동시에 떠요.</p>
         </li>
         <li>
           <p class="step-num">3</p>
-          <div class="bubble mini">--- 에 도착했어요 !<span class="time">18:00</span></div>
-          <p>이모 화면에 도착 말풍선과 시간이 떠요.</p>
+          <div class="bubble mini">경로당에 도착했어요<span class="time">18:00</span></div>
+          <p>마이크를 다시 누르면 말이 존댓말로 다듬어져 시간과 함께 보내져요.</p>
         </li>
         <li>
           <p class="step-num">4</p>
-          <p class="red small">성은이가 콕 찌르기 했어요</p>
-          <p class="todo">이모도 콕 찔러서 “확인했어요”를 돌려줘요. (실제 기능에 맞게 수정)</p>
+          <p class="step-title">엄마가 콕 찌르기 했어요 !</p>
+          <p>이모는 말로 답하거나, 콕 버튼으로 “봤어요”를 대신해요.</p>
         </li>
       </ol>
+
+      <!-- 말이 다듬어지는 방식 -->
+      <div class="transform">
+        <h3>말이 말풍선이 되는 방식</h3>
+        <div class="transform-row">
+          <p class="said">“경로당에 도착했어”</p>
+          <p class="arrow">→</p>
+          <div class="bubble mini">경로당에 도착했어요</div>
+        </div>
+        <div class="transform-row">
+          <p class="said">“집에 잘 들어왔어”</p>
+          <p class="arrow">→</p>
+          <div class="bubble mini">집에 도착했어요</div>
+        </div>
+        <div class="transform-row">
+          <p class="said">“집에 잘 도착하셨어요?”</p>
+          <p class="arrow">→</p>
+          <div class="bubble mini">집에 잘 도착하셨어요 ?</div>
+        </div>
+        <p class="small">도착 이야기는 “○○에 도착했어요”로 정리하고, 질문이나 다른 말은 말한 그대로 보여줘요.</p>
+      </div>
 
       <!-- 도착 기록 -->
       <div class="log-wrap">
         <div class="log">
-          <div class="bubble mini">할머니 댁에 도착했어요 !<span class="time">2026/12/03 17:42</span></div>
-          <div class="bubble mini">할머니 댁에 도착했어요 !<span class="time">2026/12/02 18:10</span></div>
-          <div class="bubble mini">할머니 댁에 도착했어요 !<span class="time">2026/12/01 16:55</span></div>
+          <div class="bubble mini">경로당에 도착했어요<span class="time">2026/12/01 16:55</span></div>
+          <div class="bubble mini">시장에 도착했어요<span class="time">2026/12/02 11:20</span></div>
+          <div class="bubble mini">집에 도착했어요<span class="time">2026/12/02 18:10</span></div>
         </div>
-        <p class="small">도착할 때마다 말풍선이 쌓여 기록이 돼요. <span class="todo">(예시 데이터 — 실제 기록으로 교체)</span></p>
+        <p class="small">위가 과거, 아래로 갈수록 최신. 이모 화면에는 할머니가 보낸 말이, 할머니 화면에는 이모가 보낸 말이 쌓여요. <span class="todo">(예시 데이터 — 실제 기록으로 교체)</span></p>
       </div>
 
-      <details class="tech">
+      <details class="tech" open>
         <summary>사용한 기술</summary>
-        <ul>
-          <li class="todo">동작 인식: MediaPipe / Teachable Machine / ml5.js …</li>
-          <li class="todo">음성 인식: Web Speech API …</li>
-          <li class="todo">알림 전송: Firebase / Supabase …</li>
-          <li class="todo">배포: GitHub Pages / Vercel …</li>
-        </ul>
+        <dl class="tech-list">
+          <div><dt>음성 인식</dt><dd>Web Speech API (SpeechRecognition) — 한국어(ko-KR), 연속 인식, 중간 결과를 실시간으로 말풍선에 표시</dd></div>
+          <div><dt>문장 다듬기</dt><dd>정규식으로 장소 + “도착 / 들어왔 / 왔” 표현을 찾아 “○○에 도착했어요”로 변환, 질문은 그대로 유지</dd></div>
+          <div><dt>실시간 연동</dt><dd>Firebase Realtime Database — 두 기기 사이에서 지금 화면 상태와 기록을 공유</dd></div>
+          <div><dt>같은 기기 동기화</dt><dd>BroadcastChannel + localStorage — 같은 브라우저의 두 창끼리 바로 연결 (Firebase 연결 실패 시 대안)</dd></div>
+          <div><dt>기록 저장</dt><dd>localStorage에 최근 200개까지 보관</dd></div>
+          <div><dt>그림 · 애니메이션</dt><dd>직접 그린 손그림 이미지, 콕 찌르기는 두 장의 그림을 번갈아 보여주는 프레임 애니메이션</dd></div>
+          <div><dt>예외 처리</dt><dd>음성 인식을 지원하지 않는 브라우저나 마이크 권한이 없을 때는 글자 입력 창으로 대신</dd></div>
+          <div><dt>폰트 · 배포</dt><dd>Gaegu (Google Fonts) · GitHub Pages</dd></div>
+        </dl>
       </details>
     </section>
 
@@ -228,33 +263,33 @@
     <section id="screens" class="section">
       <p class="label">05</p>
       <h2>Screens</h2>
-      <p class="lead">단순한 선 그림과 빨간 글씨만으로, 전화 한 통 같은 다정함을</p>
+      <p class="lead">단순한 선 그림 위에 말풍선 하나. 전화 한 통 같은 다정함을</p>
 
       <!-- 휴대폰 화면 비율 프레임. 파일 이름을 맞춰 images 폴더에 넣어주세요 -->
       <div class="phones">
         <figure class="media phone">
-          <img src="images/screen-01.png" alt="시작 화면" />
-          <figcaption>시작 — 콕 찌르기 / 마이크</figcaption>
+          <img src="images/screen-01.png" alt="기본 화면" />
+          <figcaption>기본 화면 — 기록 · 콕 · 마이크</figcaption>
         </figure>
         <figure class="media phone">
-          <img src="images/screen-02.png" alt="두 사람" />
-          <figcaption>할머니와 이모</figcaption>
+          <img src="images/screen-02.png" alt="듣는 중" />
+          <figcaption>듣는 중…</figcaption>
         </figure>
         <figure class="media phone">
-          <img src="images/screen-03.png" alt="엄마가 콕 찌르기 했어요" />
-          <figcaption>엄마가 콕 찌르기 했어요</figcaption>
+          <img src="images/screen-03.png" alt="도착 말풍선" />
+          <figcaption>경로당에 도착했어요</figcaption>
         </figure>
         <figure class="media phone">
-          <img src="images/screen-04.png" alt="도착했어요 말풍선" />
-          <figcaption>도착했어요 !</figcaption>
+          <img src="images/screen-04.png" alt="엄마가 콕 찌르기 했어요" />
+          <figcaption>엄마가 콕 찌르기 했어요 !</figcaption>
         </figure>
         <figure class="media phone">
-          <img src="images/screen-05.png" alt="성은이가 콕 찌르기 했어요" />
-          <figcaption>성은이가 콕 찌르기 했어요</figcaption>
+          <img src="images/screen-05.png" alt="성윤이가 콕 찌르기 했어요" />
+          <figcaption>성윤이가 콕 찌르기 했어요 !</figcaption>
         </figure>
         <figure class="media phone">
-          <img src="images/screen-06.png" alt="도착 기록" />
-          <figcaption>도착 기록</figcaption>
+          <img src="images/screen-06.png" alt="기록 보기" />
+          <figcaption>기록 보기</figcaption>
         </figure>
       </div>
     </section>
@@ -270,25 +305,25 @@
       <div class="grid two">
         <div class="obs">
           <div class="bubble"><span class="todo">할머니/이모가 실제로 하신 말</span></div>
-          <p><span class="red">관찰</span> <span class="todo">무엇을 보았는지 (예: 손을 너무 빨리 움직여서 인식이 안 됨)</span></p>
-          <p><span class="red">바꾼 점</span> <span class="todo">어떻게 고쳤는지 (예: 인식 시간을 늘리고 손 모양 가이드 추가)</span></p>
+          <p><strong>관찰</strong> <span class="todo">무엇을 보았는지 (예: 마이크를 누른 채로 말씀하려고 하심)</span></p>
+          <p><strong>바꾼 점</strong> <span class="todo">어떻게 고쳤는지 (예: 한 번 누르면 시작, 다시 누르면 끝나는 방식으로 변경)</span></p>
         </div>
         <div class="obs">
           <div class="bubble"><span class="todo">“…”</span></div>
-          <p><span class="red">관찰</span> <span class="todo">…</span></p>
-          <p><span class="red">바꾼 점</span> <span class="todo">…</span></p>
+          <p><strong>관찰</strong> <span class="todo">…</span></p>
+          <p><strong>바꾼 점</strong> <span class="todo">…</span></p>
         </div>
       </div>
 
       <div class="beforeafter">
         <figure class="media phone">
           <img src="images/before-01.png" alt="수정 전" />
-          <figcaption><span class="red">Before</span> <span class="todo">수정 전</span></figcaption>
+          <figcaption><strong>Before</strong> <span class="todo">수정 전</span></figcaption>
         </figure>
         <p class="arrow">→</p>
         <figure class="media phone">
           <img src="images/after-01.png" alt="수정 후" />
-          <figcaption><span class="red">After</span> <span class="todo">수정 후</span></figcaption>
+          <figcaption><strong>After</strong> <span class="todo">수정 후</span></figcaption>
         </figure>
       </div>
     </section>
@@ -321,13 +356,18 @@
       </div>
       <p class="lead">자녀 또는 손자는 노부모의 안전을 쉽게 확인할 수 있게 된다.</p>
       <p class="todo">회고: 만들면서 느낀 점, 앞으로 더 해보고 싶은 것</p>
+
+      <div class="hero-links">
+        <a class="btn" href="https://lightthehill.github.io/anbbu-gran/" target="_blank">할머니 화면 열기 →</a>
+        <a class="btn" href="https://lightthehill.github.io/anbu-aunt/" target="_blank">이모 화면 열기 →</a>
+      </div>
     </section>
 
   </main>
 
 
   <footer class="footer">
-    <p>인터렉티브 디자인 (2) · 기말 과제 · C240007 박경은</p>
+    <p>안부 콕 · 인터렉티브 디자인 (2) · 기말 과제 · C240007 박경은</p>
     <p>Inspired by Robin Sloan,
       <a href="https://www.robinsloan.com/notes/home-cooked-app/" target="_blank">“A web app can be a home-cooked meal”</a></p>
   </footer>
