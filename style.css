@@ -230,6 +230,7 @@ strong { font-weight: 600; color: var(--ink); }
 }
 
 /* ---------- 피드백 ---------- */
+.obs-single { max-width: 480px; margin: 0 auto; }
 .obs .bubble { width: 100%; margin-bottom: 20px; }
 .obs p { font-size: 0.92rem; }
 .obs p + p { margin-top: 6px; }

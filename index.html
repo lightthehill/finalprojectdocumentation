@@ -57,7 +57,7 @@
 
     <h1 class="hero-title">안부 콕</h1>
     <p class="hero-lead">
-      할머니가 마이크를 누르고 <strong>“나 도착했어”</strong> 한마디 하면,<br />
+      할머니께서 마이크를 누르고 “나 도착했어” 한마디만 해도<br />
       이모 화면에 말풍선으로 바로 전해지는 웹앱
     </p>
 
@@ -79,21 +79,21 @@
       <p class="lead">
         할머니께서 외출 후 집에 잘 들어가셨는지 확인하려면, 지금은 이모가 전화를 거시거나
         할머니께서 직접 문자를 보내셔야 합니다.<br />
-        <strong>안부 콕</strong>은 그 확인을 <strong>말 한마디</strong>로 바꿉니다.
-        글자를 칠 필요 없이, 평소 전화로 하던 말을 그대로 하면 됩니다.
+        안부 콕을 이용하면 음성으로 문자를 보낼 수 있습니다.
+        글자를 칠 필요 없이, 전화하는 것처럼 안부를 전달할 수 있습니다.
       </p>
 
       <div class="compare">
         <div class="box dashed">
           <p class="label">기존</p>
           <p>문자 메시지 / 전화</p>
-          <p class="small">작은 글씨로 문자를 치기는 번거롭고, 이모는 연락이 올 때까지 기다려야 해요.</p>
+          <p class="small">작은 글씨로 문자를 치기는 번거롭고, 할머니께서 문자 보내시는 것을 잊어버리신다. 이모는 연락이 올 때까지 기다려야 한다.</p>
         </div>
         <p class="arrow">→</p>
         <div class="box">
           <p class="label">안부 콕</p>
           <p>마이크 누르고 → 말하기</p>
-          <p class="small">“집에 도착했어” 한마디가 이모 화면에 말풍선과 시간으로 바로 떠요.</p>
+          <p class="small">“집에 도착했어” 한마디를 말하면 이모 화면에 말풍선과 시간으로 바로 뜬다.</p>
         </div>
       </div>
     </section>
@@ -112,7 +112,7 @@
           <ul>
             <li class="todo">70대, 이모, 할아버지와 함께 거주</li>
             <li class="todo">전화는 하시지만 문자 입력은 어려워하심</li>
-            <li class="todo">병원, 백화점, 약속 장소 등 외출하시는 경우가 있음</li>
+            <li class="todo">병원, 백화점, 약속 장소 등 외출하시는 경우가 꽤 있음</li>
           </ul>
         </div>
         <div class="box">
@@ -120,7 +120,7 @@
           <h3>이모 <span class="small">(성윤)</span></h3>
           <ul>
             <li class="todo">할머니, 할아버지와 함께 거주</li>
-            <li class="todo">할머니께 어디 도착하시거나, 식사 하시면 카톡으로 점을 보내라고 하심</li>
+            <li class="todo">할머니께서 어디 도착하시거나, 식사 하시면 카톡으로 점을 보내라고 하심</li>
             <li class="todo">할머니께서 무릎, 허리가 불편하셔서 외출하시면 걱정하심</li>
           </ul>
         </div>
@@ -136,7 +136,7 @@
       <dl class="context">
         <div>
           <dt>언제</dt>
-          <dd>할머니께서 외출했다가 집이나 목적지에 도착하셨을 때, 이모가 할머니의 귀가나 상태를 확인하고 싶을 때<br /><span class="todo">예: 병원에 갔다가 집에 도착하셨을 때</span></dd>
+          <dd>할머니께서 외출했다가 집이나 목적지에 도착하셨을 때, 이모가 할머니의 귀가나 상태를 확인하고 싶을 때<br /><span class="todo"></span></dd>
         </div>
         <div>
           <dt>어디서</dt>
@@ -144,7 +144,7 @@
         </div>
         <div>
           <dt>어떤 상태</dt>
-          <dd>카톡으로 점을 치거나 톡을 치기 힘드실 때<br /><span class="todo"></span></dd>
+          <dd>카톡을 치기 힘드실 때, 이모는 전화를 받기 어려울 때<br /><span class="todo"></span></dd>
         </div>
       </dl>
     </section>
@@ -301,18 +301,11 @@
       <h2>Feedback &amp; Iteration</h2>
       <p class="lead">실제로 써 보시게 하고, 바꾼 것들</p>
 
-      <!-- 관찰 기록: 필요한 만큼 .obs 블록을 복사해서 추가하세요 -->
-      <div class="grid two">
-        <div class="obs">
-          <div class="bubble"><span class="todo">할머니/이모가 실제로 하신 말</span></div>
-          <p><strong>관찰</strong> <span class="todo">마이크를 누른 채로 말씀하려고 하심</span></p>
-          <p><strong>바꾼 점</strong> <span class="todo">한 번 누르면 시작, 다시 누르면 끝나는 방식으로 변경</span></p>
-        </div>
-        <div class="obs">
-          <div class="bubble"><span class="todo">"글씨가 잘 안보인다”</span></div>
-          <p><strong>관찰</strong> <span class="todo">…</span></p>
-          <p><strong>바꾼 점</strong> <span class="todo">…</span></p>
-        </div>
+      <!-- 관찰 기록 (1개) -->
+      <div class="obs obs-single">
+        <div class="bubble"><span class="todo">글씨가 잘 안보인다.</span></div>
+        <p><strong>관찰</strong> <span class="todo">마이크를 누른 채로 말씀하려고 하심</span></p>
+        <p><strong>바꾼 점</strong> <span class="todo">한 번 누르면 시작, 다시 누르면 끝나는 방식으로 변경</span></p>
       </div>
 
       <div class="beforeafter">
@@ -351,7 +344,7 @@
       <div class="bubble">
         이모는 할머니의 안위를 쉽고 빠르게 확인할 수 있게 된다.
       </div>
-      <p class="lead">자녀 또는 손자는 노부모의 안전을 쉽게 확인할 수 있게 된다.</p>
+     <!--<p class="lead">자녀 또는 손자는 노부모의 안전을 쉽게 확인할 수 있게 된다.</p>-->
       <!--<p class="todo">회고: 할머니의 입장에서 어떤 웹앱이 필요할지 생각하기 어려웠다.<br />이모와 할머니께서 실제로 많이 사용하시면 좋겠다.  </p>-->
 
      <!--- <div class="hero-links">
