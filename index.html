@@ -248,16 +248,12 @@
       <details class="tech" open>
         <summary>사용한 기술</summary>
         <dl class="tech-list">
-          <div><dt>음성 인식</dt><dd>Web Speech API (SpeechRecognition) — 한국어(ko-KR), 연속 인식, 중간 결과를 실시간으로 말풍선에 표시</dd></div>
-          <div><dt>문장 다듬기</dt><dd>정규식으로 장소 + 도착 표현(도착 / 들어왔 / 돌아왔 / 왔)을 찾아 “○○에 도착했어요”로 변환, 질문은 그대로 유지</dd></div>
-          <div><dt>실시간 연동</dt><dd>Firebase Realtime Database — 두 기기 사이에서 지금 화면 상태(콕 · 말풍선)를 공유하고, 기록은 한 줄씩 추가</dd></div>
-          <div><dt>같은 기기 동기화</dt><dd>BroadcastChannel + localStorage — 같은 브라우저의 두 창끼리 바로 연결 (Firebase에 연결되지 않으면 기록도 이 방식으로 저장)</dd></div>
-          <div><dt>기록 저장</dt><dd>Firebase에 저장해 두 기기가 같은 기록을 보고, 기기에도 localStorage로 함께 저장 · 최근 200개까지 표시</dd></div>
-          <div><dt>그림 · 애니메이션</dt><dd>직접 그린 손그림 이미지, 콕 찌르기는 두 장의 그림을 0.32초마다 번갈아 보여주는 프레임 애니메이션</dd></div>
-          <div><dt>버튼 표시</dt><dd>내가 누른 버튼은 색이 채워진 아이콘 이미지로 바뀜 (콕 · 마이크 · 기록)</dd></div>
-          <div><dt>글자 크기 맞춤</dt><dd>말풍선 글자를 화면 너비에 맞춰 최대한 크게 보여주고, 넘치면 자동으로 줄임</dd></div>
-          <div><dt>예외 처리</dt><dd>음성 인식을 지원하지 않는 브라우저나 마이크 권한이 없을 때는 글자 입력 창으로 대신, 말을 못 알아들으면 다시 말해 달라는 안내</dd></div>
-          <div><dt>폰트 · 배포</dt><dd>Gaegu (Google Fonts) · GitHub Pages</dd></div>
+          <div><dt>음성 인식</dt><dd>Web Speech API — 말하는 내용을 글자로 바꿔 말풍선에 바로 보여줘요.</dd></div>
+          <div><dt>문장 다듬기</dt><dd>“병원에 도착했어”처럼 도착을 알리는 말은 “병원에 도착했어요”로 자동 정리해요.</dd></div>
+          <div><dt>두 기기 연결</dt><dd>Firebase Realtime Database — 할머니 휴대폰과 이모 휴대폰이 같은 말풍선, 콕, 기록을 실시간으로 함께 봐요.</dd></div>
+          <div><dt>버튼 표시</dt><dd>누른 버튼은 아이콘에 색이 채워져, 눌렸는지 바로 알 수 있어요.</dd></div>
+          <div><dt>그림</dt><dd>직접 그린 손그림을 사용하고, 콕은 그림 두 장을 번갈아 보여줘 움직이게 했어요.</dd></div>
+          <div><dt>배포</dt><dd>GitHub Pages — 링크만 열면 휴대폰 브라우저에서 바로 쓸 수 있어요.</dd></div>
         </dl>
       </details>
     </section>
