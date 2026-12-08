@@ -149,7 +149,7 @@ h1, h2, h3, dt, dd, summary { font-size: inherit; font-weight: inherit; }
   text-align: center;
 }
 /* 학번과 Concept 사이 정도로 띄움 */
-.hero-visual { margin-top: 140px; }
+.hero-visual { margin-top: 100px; }
 .hero-bubble { margin-bottom: 24px; }
 .pair-img { width: min(320px, 72%); height: auto; margin: 0 auto; mix-blend-mode: multiply; }
 .hero-title { margin: 40px 0 28px; }
@@ -287,7 +287,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 @media (max-width: 680px) {
   .nav ul { display: none; }
   .section { padding: 60px 0; }
-  .hero-visual { margin-top: 96px; }
+  .hero-visual { margin-top: 72px; }
   .compare { grid-template-columns: 1fr; }
   .compare .arrow { transform: rotate(90deg); }
   .context > div, .tech-list > div { grid-template-columns: 1fr; gap: 4px; }

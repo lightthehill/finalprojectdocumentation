@@ -21,7 +21,7 @@
      이름을 맞춰주세요. 파일이 없으면 "이미지 자리" 박스가 보입니다.
   4. 캐릭터    : 표지 그림은 images/hero.jpg 파일이에요 (인터렉 기말_기본.jpg 에서 두 사람만 잘라냄).
   5. 말풍선    : <div class="bubble">문구<span class="time">시간</span></div>
-  6. 영상      : 같은 폴더의 video.mp4 가 재생돼요. 바꾸려면 같은 이름으로 덮어쓰기.
+  6. 영상      : 같은 폴더의 video re.mp4 가 재생돼요. 바꾸려면 같은 이름으로 덮어쓰기.
   7. 색 / 폰트 : style.css 맨 위 :root 변수만 바꾸면 전체가 바뀝니다.
   8. 글자 스타일은 5가지뿐이에요 (style.css "글자 스타일" 부분):
      큰 제목 / 소제목 / 글자 / 작은 글자(회색) / 라벨(작은 굵은 글자)
@@ -121,7 +121,7 @@
           <h3>이모 <span class="small">(성윤)</span></h3>
           <ul>
             <li>할머니, 할아버지와 함께 거주</li>
-            <li>할머니께서 어디 도착하시거나, 식사 하시면 카톡으로 점을 보내라고 하심</li>
+            <li>할머니께서 어디 도착하시거나, 식사하시면 카톡으로 점을 보내라고 하심</li>
             <li>할머니께서 무릎, 허리가 불편하셔서 외출하시면 걱정하심</li>
           </ul>
         </div>
@@ -192,23 +192,25 @@
       <ol class="steps">
         <li>
           <p class="step-num">1</p>
-          <p class="step-title">성윤이 콕 찌르기 했어요 !</p>
+          <p class="step-title">성윤이가 콕 찌르기 했어요 !</p>
           <p>이모는 할머니께서 병원에 도착하셨는지 궁금해요. 이모는 할머니를 콕 찌르기 해요.</p>
         </li>
         <li>
           <p class="step-num">2</p>
-          <p class="step-title">할머니 도착</p>
+          <p class="step-title">할머니께서 병원에 도착하셨어요.</p>
           <p>할머니께서 화면을 열고 마이크를 한 번 눌러요.</p>
         </li>
         <li>
           <p class="step-num">3</p>
+          <p class="step-title">할머니께서 음성 메시지를 보내요.</p>
           <div class="bubble mini">듣는 중…</div>
-          <p>“병원에 도착했어” 라고 말하면, 글자가 화면에 그대로 떠요.</p>
+          <p>“병원에 도착했어”라고 말하면, 글자가 화면에 그대로 떠요.</p>
         </li>
         <li>
           <p class="step-num">4</p>
+          <p class="step-title">음성 메시지가 이모께 보내져요.</p>
           <div class="bubble mini">병원에 도착했어요<span class="time">18:00</span></div>
-          <p>마이크를 다시 누르면 말이 존댓말로 다듬어져 시간과 함께 보내져요.</p>
+          <p>마이크를 다시 누르면 말이 다듬어져 시간과 함께 보내져요.</p>
         </li>
       </ol>
 
@@ -247,12 +249,14 @@
         <summary>사용한 기술</summary>
         <dl class="tech-list">
           <div><dt>음성 인식</dt><dd>Web Speech API (SpeechRecognition) — 한국어(ko-KR), 연속 인식, 중간 결과를 실시간으로 말풍선에 표시</dd></div>
-          <div><dt>문장 다듬기</dt><dd>정규식으로 장소 + “도착 / 들어왔 / 왔” 표현을 찾아 “○○에 도착했어요”로 변환, 질문은 그대로 유지</dd></div>
-          <div><dt>실시간 연동</dt><dd>Firebase Realtime Database — 두 기기 사이에서 지금 화면 상태와 기록을 공유</dd></div>
-          <div><dt>같은 기기 동기화</dt><dd>BroadcastChannel + localStorage — 같은 브라우저의 두 창끼리 바로 연결 (Firebase 연결 실패 시 대안)</dd></div>
-          <div><dt>기록 저장</dt><dd>localStorage에 최근 200개까지 보관</dd></div>
-          <div><dt>그림 · 애니메이션</dt><dd>직접 그린 손그림 이미지, 콕 찌르기는 두 장의 그림을 번갈아 보여주는 프레임 애니메이션</dd></div>
-          <div><dt>예외 처리</dt><dd>음성 인식을 지원하지 않는 브라우저나 마이크 권한이 없을 때는 글자 입력 창으로 대신</dd></div>
+          <div><dt>문장 다듬기</dt><dd>정규식으로 장소 + 도착 표현(도착 / 들어왔 / 돌아왔 / 왔)을 찾아 “○○에 도착했어요”로 변환, 질문은 그대로 유지</dd></div>
+          <div><dt>실시간 연동</dt><dd>Firebase Realtime Database — 두 기기 사이에서 지금 화면 상태(콕 · 말풍선)를 공유하고, 기록은 한 줄씩 추가</dd></div>
+          <div><dt>같은 기기 동기화</dt><dd>BroadcastChannel + localStorage — 같은 브라우저의 두 창끼리 바로 연결 (Firebase에 연결되지 않으면 기록도 이 방식으로 저장)</dd></div>
+          <div><dt>기록 저장</dt><dd>Firebase에 저장해 두 기기가 같은 기록을 보고, 기기에도 localStorage로 함께 저장 · 최근 200개까지 표시</dd></div>
+          <div><dt>그림 · 애니메이션</dt><dd>직접 그린 손그림 이미지, 콕 찌르기는 두 장의 그림을 0.32초마다 번갈아 보여주는 프레임 애니메이션</dd></div>
+          <div><dt>버튼 표시</dt><dd>내가 누른 버튼은 색이 채워진 아이콘 이미지로 바뀜 (콕 · 마이크 · 기록)</dd></div>
+          <div><dt>글자 크기 맞춤</dt><dd>말풍선 글자를 화면 너비에 맞춰 최대한 크게 보여주고, 넘치면 자동으로 줄임</dd></div>
+          <div><dt>예외 처리</dt><dd>음성 인식을 지원하지 않는 브라우저나 마이크 권한이 없을 때는 글자 입력 창으로 대신, 말을 못 알아들으면 다시 말해 달라는 안내</dd></div>
           <div><dt>폰트 · 배포</dt><dd>Gaegu (Google Fonts) · GitHub Pages</dd></div>
         </dl>
       </details>
@@ -303,13 +307,13 @@
       <!-- 관찰 기록: 더 추가하려면 .obs 블록을 복사하세요 -->
       <div class="grid two">
         <div class="obs">
-          <div class="bubble">글씨가 잘 안보인다.</div>
+          <div class="bubble">글씨가 잘 안 보인다.</div>
           <p><strong>관찰</strong> 할머니께서 보시기에 글씨가 너무 작음</p>
           <p><strong>바꾼 점</strong> 글씨 크기 확대</p>
         </div>
         <div class="obs">
-          <div class="bubble">버튼이 눌린건지 확인이 잘 안된다.</div>
-          <p><strong>관찰</strong> 할머니께서 버튼이 눌린 것인지 헷갈려 하심</p>
+          <div class="bubble">버튼이 눌린 건지 확인이 잘 안 된다.</div>
+          <p><strong>관찰</strong> 할머니께서 버튼이 눌린 것인지 헷갈려하심</p>
           <p><strong>바꾼 점</strong> 버튼이 눌렸을 때 아이콘의 색 채우기</p>
         </div>
       </div>
@@ -334,12 +338,12 @@
       <h2>Video</h2>
 
       <!--
-        영상 파일은 index.html 과 같은 폴더의 video.mp4 를 재생합니다.
-        다른 파일로 바꾸려면 src="video.mp4" 의 이름만 바꿔주세요.
+        영상 파일은 index.html 과 같은 폴더의 video re.mp4 를 재생합니다.
+        다른 파일로 바꾸려면 src="video re.mp4" 의 이름만 바꿔주세요.
         poster="images/파일.jpg" 를 넣으면 재생 전 대표 이미지를 정할 수 있어요.
       -->
       <div class="video-file">
-        <video src="video.mp4" controls playsinline preload="metadata" class="center-media"></video>
+        <video src="video%20re.mp4" controls playsinline preload="metadata" class="center-media"></video>
       </div>
     </section>
 
