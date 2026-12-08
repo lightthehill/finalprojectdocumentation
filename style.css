@@ -262,7 +262,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 }
 
 /* ---------- 피드백 ---------- */
-.obs-single { max-width: 480px; margin: 0 auto; }
+#feedback .grid { margin-top: 28px; }
 .obs .bubble { width: 100%; margin-bottom: 20px; }
 .obs p + p { margin-top: 6px; }
 .beforeafter {
