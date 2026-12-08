@@ -19,10 +19,12 @@
      다 채우면 class="todo" 를 지워주세요.
   3. 이미지    : images 폴더에 파일을 넣고 <img src="images/파일이름"> 과
      이름을 맞춰주세요. 파일이 없으면 "이미지 자리" 박스가 보입니다.
-  4. 캐릭터    : 표지 그림은 images/characters.jpg 파일이에요. 바꾸려면 같은 이름으로 덮어쓰기.
+  4. 캐릭터    : 표지 그림은 images/hero.jpg 파일이에요 (인터렉 기말_기본.jpg 에서 두 사람만 잘라냄).
   5. 말풍선    : <div class="bubble">문구<span class="time">시간</span></div>
   6. 영상      : 같은 폴더의 video.mp4 가 재생돼요. 바꾸려면 같은 이름으로 덮어쓰기.
   7. 색 / 폰트 : style.css 맨 위 :root 변수만 바꾸면 전체가 바뀝니다.
+  8. 글자 스타일은 5가지뿐이에요 (style.css "글자 스타일" 부분):
+     큰 제목 / 소제목 / 글자 / 작은 글자(회색) / 라벨(작은 굵은 글자)
   ================================================================
 -->
 
@@ -45,15 +47,17 @@
 
   <!-- ───────── 표지 ───────── -->
   <header class="hero" id="top">
-    <p class="label">인터렉티브 디자인 (2) 기말 과제</p>
+    <p class="small">인터렉티브 디자인 (2) 기말 과제</p>
+    <p class="small">C240007 박경은</p>
 
-    <div class="bubble hero-bubble">
-      집에 도착했어요 !
-      <span class="time">2026/11/30 18:00</span>
+    <div class="hero-visual">
+      <div class="bubble hero-bubble">
+        집에 도착했어요 !
+        <span class="time">2026/11/30 18:00</span>
+      </div>
+      <!-- 두 사람 그림: images/인터렉 기말_기본.jpg 에서 두 사람 부분만 잘라낸 images/hero.jpg -->
+      <img class="pair-img" src="images/hero.jpg" alt="이모와 할머니가 나란히 서 있는 손그림" />
     </div>
-
-    <!-- 두 캐릭터 그림 (images/characters.jpg) -->
-    <img class="pair-img" src="images/characters.jpg" alt="이모와 할머니가 나란히 서 있는 손그림" />
 
     <h1 class="hero-title">안부 콕</h1>
     <p class="hero-lead">
@@ -65,7 +69,6 @@
       <a class="btn" href="https://lightthehill.github.io/anbbu-gran/" target="_blank">할머니 화면 열기 →</a>
       <a class="btn" href="https://lightthehill.github.io/anbu-aunt/" target="_blank">이모 화면 열기 →</a>
     </div>
-    <p class="hero-meta">C240007 박경은</p>
   </header>
 
 
@@ -85,14 +88,14 @@
 
       <div class="compare">
         <div class="box dashed">
-          <p class="label">기존</p>
-          <p>문자 메시지 / 전화</p>
+          <p class="tag">기존</p>
+          <p class="small">문자 메시지 / 전화</p>
           <p class="small">할머니께서 작은 글자로 문자를 치기 번거로워하시고 잘 잊어버리신다. 전화 같은 경우에는 이모가 받지 못하는 상황일 수 있다.</p>
         </div>
         <p class="arrow">→</p>
         <div class="box">
-          <p class="label">안부 콕</p>
-          <p>마이크 누르고 → 말하기</p>
+          <p class="tag">안부 콕</p>
+          <p class="small">마이크 누르고 → 말하기</p>
           <p class="small">“집에 도착했어” 한마디를 말하면 이모 화면에 말풍선과 시간으로 바로 뜬다.</p>
         </div>
       </div>
@@ -107,21 +110,19 @@
 
       <div class="grid two">
         <div class="box">
-          <p class="label"></p>
           <h3>할머니 <span class="small">(엄마)</span></h3>
           <ul>
-            <li class="todo">70대, 이모, 할아버지와 함께 거주</li>
-            <li class="todo">전화는 하시지만 문자 입력은 어려워하심</li>
-            <li class="todo">병원, 백화점, 약속 장소 등 외출하시는 경우가 꽤 있음</li>
+            <li>70대, 이모, 할아버지와 함께 거주</li>
+            <li>전화는 하시지만 문자 입력은 어려워하심</li>
+            <li>병원, 백화점, 약속 장소 등 외출하시는 경우가 꽤 있음</li>
           </ul>
         </div>
         <div class="box">
-          <p class="label"></p>
           <h3>이모 <span class="small">(성윤)</span></h3>
           <ul>
-            <li class="todo">할머니, 할아버지와 함께 거주</li>
-            <li class="todo">할머니께서 어디 도착하시거나, 식사 하시면 카톡으로 점을 보내라고 하심</li>
-            <li class="todo">할머니께서 무릎, 허리가 불편하셔서 외출하시면 걱정하심</li>
+            <li>할머니, 할아버지와 함께 거주</li>
+            <li>할머니께서 어디 도착하시거나, 식사 하시면 카톡으로 점을 보내라고 하심</li>
+            <li>할머니께서 무릎, 허리가 불편하셔서 외출하시면 걱정하심</li>
           </ul>
         </div>
       </div>
@@ -136,15 +137,15 @@
       <dl class="context">
         <div>
           <dt>언제</dt>
-          <dd>할머니께서 외출했다가 집이나 목적지에 도착하셨을 때, 이모가 할머니의 귀가나 상태를 확인하고 싶을 때<br /><span class="todo"></span></dd>
+          <dd>할머니께서 외출했다가 집이나 목적지에 도착하셨을 때, 이모가 할머니의 귀가나 상태를 확인하고 싶을 때</dd>
         </div>
         <div>
           <dt>어디서</dt>
-          <dd>어디서든, 핸드폰으로 사용 가능 <br /><span class="todo"></span></dd>
+          <dd>어디서든, 핸드폰으로 사용 가능 </dd>
         </div>
         <div>
           <dt>어떤 상태</dt>
-          <dd>할머니께서 카톡을 치기 힘드실 때, 이모는 전화를 받기 어려울 때<br /><span class="todo"></span></dd>
+          <dd>할머니께서 카톡을 치기 힘드실 때, 이모는 전화를 받기 어려울 때</dd>
         </div>
       </dl>
     </section>
@@ -154,7 +155,6 @@
     <section id="how" class="section">
       <p class="label">04</p>
       <h2>How it works</h2>
-      <p class="lead"></p>
 
       <!-- 버튼 세 개 -->
       <div class="inputs">
@@ -240,7 +240,7 @@
           <div class="bubble mini">집에 도착했어요<span class="time">2026/11/30 14:20</span></div>
           <div class="bubble mini">밥 먹었어요<span class="time">2026/11/30 18:10</span></div>
         </div>
-        <p class="small">위가 과거, 아래로 갈수록 최신. 이모 화면에는 할머니가 보낸 말이, 할머니 화면에는 이모가 보낸 말이 쌓여요. <span class="todo"></span></p>
+        <p class="small">위가 과거, 아래로 갈수록 최신. 이모 화면에는 할머니가 보낸 말이, 할머니 화면에는 이모가 보낸 말이 쌓여요.</p>
       </div>
 
       <details class="tech" open>
@@ -299,24 +299,23 @@
     <section id="feedback" class="section">
       <p class="label">06</p>
       <h2>Feedback &amp; Iteration</h2>
-      <p class="lead"></p>
 
       <!-- 관찰 기록 (1개) -->
       <div class="obs obs-single">
-        <div class="bubble"><span class="todo">글씨가 잘 안보인다.</span></div>
-        <p><strong>관찰</strong> <span class="todo">할머니께서 보시기에 글씨가 너무 작음</span></p>
-        <p><strong>바꾼 점</strong> <span class="todo">글씨 크기 확대</span></p>
+        <div class="bubble">글씨가 잘 안보인다.</div>
+        <p><strong>관찰</strong> 할머니께서 보시기에 글씨가 너무 작음</p>
+        <p><strong>바꾼 점</strong> 글씨 크기 확대</p>
       </div>
 
       <div class="beforeafter">
         <figure class="media phone">
           <img src="images/before-01.png" alt="수정 전" />
-          <figcaption><strong>Before</strong> <span class="todo">수정 전</span></figcaption>
+          <figcaption><strong>Before</strong> 수정 전</figcaption>
         </figure>
         <p class="arrow">→</p>
         <figure class="media phone">
           <img src="images/after-01.png" alt="수정 후" />
-          <figcaption><strong>After</strong> <span class="todo">수정 후</span></figcaption>
+          <figcaption><strong>After</strong> 수정 후</figcaption>
         </figure>
       </div>
     </section>
@@ -326,7 +325,6 @@
     <section id="video" class="section">
       <p class="label">07</p>
       <h2>Video</h2>
-      <p class="lead"></p>
 
       <!--
         영상 파일은 index.html 과 같은 폴더의 video.mp4 를 재생합니다.
@@ -344,7 +342,6 @@
       <div class="bubble">
         이모는 할머니의 안위를 쉽고 빠르게 확인할 수 있게 된다.
       </div>
-      <p class="lead"></p>
       <!--<p class="todo">회고: 할머니의 입장에서 어떤 웹앱이 필요할지 생각하기 어려웠다.<br />이모와 할머니께서 실제로 많이 사용하시면 좋겠다.  </p>-->
 
      <!--- <div class="hero-links">
