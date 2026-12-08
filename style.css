@@ -152,7 +152,7 @@ h1, h2, h3, dt, dd, summary { font-size: inherit; font-weight: inherit; }
 .hero-visual { margin-top: 140px; }
 .hero-bubble { margin-bottom: 24px; }
 .pair-img { width: min(320px, 72%); height: auto; margin: 0 auto; mix-blend-mode: multiply; }
-.hero-title { margin: 40px 0 12px; }
+.hero-title { margin: 40px 0 28px; }
 .hero-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
 .btn {
